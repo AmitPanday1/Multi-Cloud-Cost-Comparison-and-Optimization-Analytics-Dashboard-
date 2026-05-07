@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Cost Comparison Graph</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h1 class="text-center mb-5">
+Cloud Cost Comparison Graph
+</h1>
+
+<canvas id="comparisonChart"></canvas>
+
+</div>
+
+<script>
+
+const graph = document.getElementById('comparisonChart');
+
+new Chart(graph, {
+
+    type: 'pie',
+
+    data: {
+
+        labels: ['AWS', 'Azure', 'GCP'],
+
+        datasets: [{
+            data: [11.4, 13.1, 9.4]
+        }]
+    }
+
+});
+
+</script>
+
+</body>
+</html>
